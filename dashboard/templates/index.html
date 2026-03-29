@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Driver Behavior Profiling and Risk Trend Analysis Dashboard using Vehicle Telemetry Data">
+    <title>Driver Behavior Profiling and Risk Trend Analysis Using Vehicle Telemetry Data</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+
+<body>
+
+    <!-- ─── Header ──────────────────────────────────────────────────────── -->
+    <header class="top-bar">
+        <div class="top-bar__brand">
+            <span class="top-bar__icon">🏎️</span>
+            <h1>Driver Risk Analytics</h1>
+            <span class="top-bar__badge">Telemetry AI v2</span>
+        </div>
+        <p class="top-bar__sub">Post-Drive Behaviour Profiling &amp; Real-Time Driver Coaching</p>
+    </header>
+
+    <!-- ─── Main content ────────────────────────────────────────────────── -->
+    <main class="container">
+
+        <!-- Section: Driver Cards -->
+        <section id="sec-drivers" class="section">
+            <h2 class="section__title">Driver Overview</h2>
+            <div id="driver-cards" class="card-grid">
+                <div class="loader">Loading drivers…</div>
+            </div>
+        </section>
+
+        <!-- Section: Real-Time Driver Coaching & Feedback -->
+        <section id="sec-feedback" class="section">
+            <h2 class="section__title">🎯 Real-Time Driver Coaching & Feedback</h2>
+            <div class="chart-toolbar">
+                <label for="feedback-driver-select">Select Driver:</label>
+                <select id="feedback-driver-select"></select>
+            </div>
+            <div id="feedback-container" class="feedback-grid">
+                <div class="loader">Select a driver to view feedback…</div>
+            </div>
+        </section>
+
+        <!-- Section: Risk Trend Chart -->
+        <section id="sec-trend" class="section">
+            <h2 class="section__title">Risk Trend Analysis</h2>
+            <div class="chart-toolbar">
+                <label for="trend-driver-select">Select Driver:</label>
+                <select id="trend-driver-select"></select>
+            </div>
+            <div class="chart-wrapper glass-card">
+                <canvas id="trendChart"></canvas>
+            </div>
+        </section>
+
+        <!-- Section: Model Performance -->
+        <section id="sec-model" class="section two-col">
+            <div>
+                <h2 class="section__title">Model Accuracy Comparison</h2>
+                <div class="chart-wrapper glass-card">
+                    <canvas id="accuracyChart"></canvas>
+                </div>
+            </div>
+            <div>
+                <h2 class="section__title">Confusion Matrix — Random Forest</h2>
+                <div class="chart-wrapper glass-card" id="cm-container">
+                    <canvas id="cmChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Feature Importance -->
+        <section id="sec-features" class="section">
+            <h2 class="section__title">Feature Importance</h2>
+            <div class="chart-wrapper glass-card">
+                <canvas id="importanceChart"></canvas>
+            </div>
+        </section>
+
+        <!-- Section: Trip Detail Table -->
+        <section id="sec-trips" class="section">
+            <h2 class="section__title">Trip Detail Table</h2>
+            <div class="table-toolbar">
+                <label for="table-driver-select">Filter by Driver:</label>
+                <select id="table-driver-select">
+                    <option value="all">All Drivers</option>
+                </select>
+                <label for="table-sort" style="margin-left:1rem;">Sort by:</label>
+                <select id="table-sort">
+                    <option value="trip_id">Trip ID</option>
+                    <option value="risk_score">Risk Score</option>
+                    <option value="avg_speed">Avg Speed</option>
+                    <option value="max_speed">Max Speed</option>
+                </select>
+            </div>
+            <div class="table-scroll glass-card">
+                <table id="trip-table">
+                    <thead>
+                        <tr>
+                            <th>Driver</th>
+                            <th>Trip</th>
+                            <th>Avg Speed</th>
+                            <th>Max Speed</th>
+                            <th>Harsh Brake %</th>
+                            <th>Sudden Accel %</th>
+                            <th>Overspeed %</th>
+                            <th>Risk Score</th>
+                            <th>Category</th>
+                            <th>Behavior</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Driver Behavior Profiling &amp; Risk Trend Analysis System &mdash; ML-Powered Telemetry Analytics with
+            Real-Time Coaching</p>
+    </footer>
+
+    <script src="/static/js/main.js"></script>
+</body>
+
+</html>

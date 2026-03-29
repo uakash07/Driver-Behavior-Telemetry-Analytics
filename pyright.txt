@@ -1,0 +1,79 @@
+/Users/akashumapathi/Downloads/Telemetry-Based Driver Behavior & Risk Profiling System /analysis/feedback.py
+  /Users/akashumapathi/Downloads/Telemetry-Based Driver Behavior & Risk Profiling System /analysis/feedback.py:119:25 - error: Argument of type "Series | ndarray[_AnyShape, dtype[Any]] | Any | Unknown" cannot be assigned to parameter "x" of type "ConvertibleToFloat" in function "__new__"
+    Type "Series | ndarray[_AnyShape, dtype[Any]] | Any | Unknown" is not assignable to type "ConvertibleToFloat"
+      Type "Series" is not assignable to type "ConvertibleToFloat"
+        "Series" is not assignable to "str"
+        "Series" is incompatible with protocol "Buffer"
+          "__buffer__" is not present
+        "Series" is incompatible with protocol "SupportsFloat"
+          "__float__" is not present
+        "Series" is incompatible with protocol "SupportsIndex"
+    ... (reportArgumentType)
+  /Users/akashumapathi/Downloads/Telemetry-Based Driver Behavior & Risk Profiling System /analysis/feedback.py:119:25 - error: Argument of type "Series | ndarray[_AnyShape, dtype[Any]] | Any | Unknown" cannot be assigned to parameter "x" of type "ConvertibleToFloat" in function "__new__"
+    Type "Series | ndarray[_AnyShape, dtype[Any]] | Any | Unknown" is not assignable to type "ConvertibleToFloat"
+      Type "Series" is not assignable to type "ConvertibleToFloat"
+        "Series" is not assignable to "str"
+        "Series" is incompatible with protocol "Buffer"
+          "__buffer__" is not present
+        "Series" is incompatible with protocol "SupportsFloat"
+          "__float__" is not present
+        "Series" is incompatible with protocol "SupportsIndex" (reportArgumentType)
+  /Users/akashumapathi/Downloads/Telemetry-Based Driver Behavior & Risk Profiling System /analysis/feedback.py:120:27 - error: Argument of type "Series | Any | Unknown" cannot be assigned to parameter "x" of type "ConvertibleToFloat" in function "__new__"
+    Type "Series | Any | Unknown" is not assignable to type "ConvertibleToFloat"
+      Type "Series" is not assignable to type "ConvertibleToFloat"
+        "Series" is not assignable to "str"
+        "Series" is incompatible with protocol "Buffer"
+          "__buffer__" is not present
+        "Series" is incompatible with protocol "SupportsFloat"
+          "__float__" is not present
+        "Series" is incompatible with protocol "SupportsIndex"
+    ... (reportArgumentType)
+  /Users/akashumapathi/Downloads/Telemetry-Based Driver Behavior & Risk Profiling System /analysis/feedback.py:120:27 - error: Argument of type "Series | Any | Unknown" cannot be assigned to parameter "x" of type "ConvertibleToFloat" in function "__new__"
+    Type "Series | Any | Unknown" is not assignable to type "ConvertibleToFloat"
+      Type "Series" is not assignable to type "ConvertibleToFloat"
+        "Series" is not assignable to "str"
+        "Series" is incompatible with protocol "Buffer"
+          "__buffer__" is not present
+        "Series" is incompatible with protocol "SupportsFloat"
+          "__float__" is not present
+        "Series" is incompatible with protocol "SupportsIndex" (reportArgumentType)
+  /Users/akashumapathi/Downloads/Telemetry-Based Driver Behavior & Risk Profiling System /analysis/feedback.py:166:21 - error: Argument of type "Series | ndarray[_AnyShape, dtype[Any]] | Any | Unknown" cannot be assigned to parameter "x" of type "ConvertibleToFloat" in function "__new__"
+    Type "Series | ndarray[_AnyShape, dtype[Any]] | Any | Unknown" is not assignable to type "ConvertibleToFloat"
+      Type "Series" is not assignable to type "ConvertibleToFloat"
+        "Series" is not assignable to "str"
+        "Series" is incompatible with protocol "Buffer"
+          "__buffer__" is not present
+        "Series" is incompatible with protocol "SupportsFloat"
+          "__float__" is not present
+        "Series" is incompatible with protocol "SupportsIndex"
+    ... (reportArgumentType)
+  /Users/akashumapathi/Downloads/Telemetry-Based Driver Behavior & Risk Profiling System /analysis/feedback.py:166:21 - error: Argument of type "Series | ndarray[_AnyShape, dtype[Any]] | Any | Unknown" cannot be assigned to parameter "x" of type "ConvertibleToFloat" in function "__new__"
+    Type "Series | ndarray[_AnyShape, dtype[Any]] | Any | Unknown" is not assignable to type "ConvertibleToFloat"
+      Type "Series" is not assignable to type "ConvertibleToFloat"
+        "Series" is not assignable to "str"
+        "Series" is incompatible with protocol "Buffer"
+          "__buffer__" is not present
+        "Series" is incompatible with protocol "SupportsFloat"
+          "__float__" is not present
+        "Series" is incompatible with protocol "SupportsIndex" (reportArgumentType)
+/Users/akashumapathi/Downloads/Telemetry-Based Driver Behavior & Risk Profiling System /dashboard/app.py
+  /Users/akashumapathi/Downloads/Telemetry-Based Driver Behavior & Risk Profiling System /dashboard/app.py:54:47 - error: Argument of type "Series | Any | Unknown" cannot be assigned to parameter "x" of type "ConvertibleToFloat" in function "__new__"
+    Type "Series | Any | Unknown" is not assignable to type "ConvertibleToFloat"
+      Type "Series" is not assignable to type "ConvertibleToFloat"
+        "Series" is not assignable to "str"
+        "Series" is incompatible with protocol "Buffer"
+          "__buffer__" is not present
+        "Series" is incompatible with protocol "SupportsFloat"
+          "__float__" is not present
+        "Series" is incompatible with protocol "SupportsIndex"
+    ... (reportArgumentType)
+  /Users/akashumapathi/Downloads/Telemetry-Based Driver Behavior & Risk Profiling System /dashboard/app.py:54:47 - error: Argument of type "Series | Any | Unknown" cannot be assigned to parameter "x" of type "ConvertibleToFloat" in function "__new__"
+    Type "Series | Any | Unknown" is not assignable to type "ConvertibleToFloat"
+      Type "Series" is not assignable to type "ConvertibleToFloat"
+        "Series" is not assignable to "str"
+        "Series" is incompatible with protocol "Buffer"
+          "__buffer__" is not present
+        "Series" is incompatible with protocol "SupportsFloat"
+          "__float__" is not present
+        "Series" is incompatible with protocol "SupportsIndex" (reportArgumentType)
+8 errors, 0 warnings, 0 informations

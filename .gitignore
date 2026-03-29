@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+/.env
+
+# Data & Outputs
+outputs/
+
+# Dashboard & JS
+node_modules/
+.DS_Store
+dist/
+dist-ssr/
+*.local
+.vscode/
+
+# Build and IDE artifacts
+*.log
+*.sqlite
+.idea/
+*.swp

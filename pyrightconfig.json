@@ -1,0 +1,13 @@
+{
+    "pythonVersion": "3.11",
+    "typeCheckingMode": "basic",
+    "venvPath": "/Users/akashumapathi/Downloads/Telemetry-Based Driver Behavior & Risk Profiling System ",
+    "venv": ".venv",
+    "executionEnvironments": [
+        {
+            "root": "/Users/akashumapathi/Downloads/Telemetry-Based Driver Behavior & Risk Profiling System "
+        }
+    ],
+    "reportArgumentType": "warning",
+    "reportCallIssue": "warning"
+}
